@@ -1562,7 +1562,7 @@ code {
 .tier li:last-child { margin-bottom: 0; }
 .tier li::before { content: "—"; position: absolute; left: 0; color: var(--ink-muted); }
 
-/* 30-scenario waffle: 15 named and open, 15 withheld */
+/* 30-scenario waffle: all 30 are in the gated bundle; 15 names are public, 15 are unnamed */
 .waffle { display: grid; grid-template-columns: repeat(15, 1fr); gap: 4px; margin-top: 18px; }
 .waffle .cell {
   aspect-ratio: 1;
